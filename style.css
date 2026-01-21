@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ccc;
+    font-family: Arial, sans-serif;
+}
+.continer{
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0;
+}
+.control{
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 50px;
+    padding: 50px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow:3px 3px 5px 4px rgba(1, 1, 1, 0.1);
+}
+span{
+    font-size: 20px;
+    color: #1342EA;
+}
+.one{
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+.label{
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.label-a{
+    grid-column: 1 /span 2;
+}
+input,select,textarea{
+    padding: 6px 10px;
+    border: 1px solid#ccc;
+    border-radius: 4px;
+    font-size: 15px;
+}
+.button{
+    display: flex;
+    justify-content: end;
+    margin-top: 20px;
+    float: right;
+    cursor: pointer;
+    background-color: red;
+    padding: 5px 10px;
+    color: white;
+    border-radius: 6px;
+}
+button:hover{
+    background-color: #ccc;
+    color: black;
+    border: 2px solid red;
+}
+@media (max-width:460px){.label-a{
+    grid-column: 1 /span 2;
+}
+}
